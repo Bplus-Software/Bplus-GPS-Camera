@@ -1,0 +1,6 @@
+<resources>
+    <style name="MapPickerWindowAnimation">
+        <item name="android:windowEnterAnimation">@anim/map_picker_hold</item>
+        <item name="android:windowExitAnimation">@anim/map_picker_hold</item>
+    </style>
+</resources>

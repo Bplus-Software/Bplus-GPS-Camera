@@ -1,0 +1,10 @@
+/build/
+/target/
+/.test-deps/
+*.apk
+*.aab
+*.keystore
+*.p12
+*.jks
+.env
+local.properties
